@@ -1,0 +1,15 @@
+{
+  "12323217": {
+    "name": "Divya",
+    "branch": "Computer Science",
+    "semesters": {
+      "Sem-6": {
+        "subjects": [
+          { "name": "Cloud Computing & DevOps", "marks": 92 },
+          { "name": "Distributed Systems", "marks": 88 },
+          { "name": "Computer Networks", "marks": 85 }
+        ]
+      }
+    }
+  }
+}
